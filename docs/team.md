@@ -8,9 +8,9 @@ We're **The Cats**, *FIRST* LEGO League Challenge team **71447** from
 Connecticut. This is our BIOGLOW season (2026–27).
 
 <div class="member red"><b>Asher</b> — <em>write a sentence about yourself and your favorite part of the robot</em></div>
-<div class="member green"><b>Thomas</b> — <em>...</em></div>
+<div class="member green"><b>Thomas</b> — <em>my favorite part of the robot is the color sensor </em></div>
 <div class="member cyan"><b>Konrad</b> — <em>...</em></div>
-<div class="member blue"><b>Aedan</b> — <em>...</em></div>
+<div class="member blue"><b>Aedan</b> — <em>My favorite part of the robot is the easy way to attach the attachments </em></div>
 <div class="member rainbow"><b>Brandon</b> — <em>...</em></div>
 
 ## Our season so far
