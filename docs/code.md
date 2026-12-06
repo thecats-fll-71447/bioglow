@@ -10,10 +10,7 @@ All of our code is on GitHub:
 We write Cat-Bot's programs in **Python** using **Pybricks**.
 
 ## One menu for the whole match
-Cat-Bot runs **one program** that shows a menu on the hub. From the blue home
-area we run **A**, **B**, and **C**. From the red home area we run **1**, and
-then **2** for everything else. After each run the menu remembers where we
-are, so the next run is ready to go. We just press the center button.
+Cat-Bot runs **one program** that shows a menu on the hub. From the blue home area we run **A**, **B**, and **C**. From the red home area we run **1**, and then **2** for everything else. After each run the menu remembers where we are, so the next run is ready to go. We just press the center button.
 
 ## One file per run
 Each launch has its own file (`run_b_fungus.py`, `run_9_vine_roots.py`, …).
