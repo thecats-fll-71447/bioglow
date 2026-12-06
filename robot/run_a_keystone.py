@@ -6,15 +6,22 @@
 #
 
 from robot import driveBase
-
+from robot import attachment
 
 def run():
     # Mission 13
-    print('KEYSTONE', 'SPEICES', '???')
+    print('alto' '_' 'sax')
     driveBase.settings(straight_speed=400)
-    driveBase.straight(735)
+    driveBase.straight(765)
     driveBase.turn(45)
     driveBase.straight(200)
-    driveBase.straight(-200)
+    driveBase.straight(-100)
     driveBase.turn(-45)
-    driveBase.straight(-735)
+    attachment.run_angle(500, 720)
+    driveBase.turn(30)
+    driveBase.straight(100)
+    attachment.run_angle(-500, 570)
+    driveBase.straight(-100)
+    driveBase.straight(-200)
+    driveBase.turn(-60)
+    driveBase.straight(-650)
