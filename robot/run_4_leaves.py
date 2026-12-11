@@ -19,6 +19,7 @@ def check():
     driveBase.turn(-45)
     driveBase.straight(5 * 25.4)
     attachment.run_angle(500, -60)
+    driveBase.straight(-15)
     wait(1500)
     attachment.run_angle(500, 60, Stop.COAST)
     driveBase.straight(-3 * 25.4)
@@ -28,14 +29,23 @@ def check():
     # Grab the Leaves
     # left side set up at second black line
 def grab():
-    #TurnToLoad(-500, -200, 50)
-    driveBase.straight(730)
-    driveBase.settings(turn_rate=60)
-    driveBase.turn(-52)
-    driveBase.settings(turn_rate=default_turn_rate)
-    driveBase.straight(5 * INCHES_TO_MM+32+16)
-    attachment.run_angle(500, 360) # pick up leaves
-    driveBase.turn(-57)
-    driveBase.use_gyro(False) # turn off gyro for drive back
-    driveBase.straight(700, then=Stop.COAST)
-    #DriveToWall(200, 30)
+    # The main program starts here.
+    # the second black line has to be alined to the right side of the robot
+    driveBase.settings(straight_speed=400)
+    attachment.run_angle(500, -250)
+    driveBase.straight(30 * 25.4)
+    driveBase.turn(-45)
+    driveBase.use_gyro(False)
+    driveBase.straight(5 * 25.4)
+    driveBase.reset
+    driveBase.use_gyro(True)
+    driveBase.settings(straight_speed=200)
+    driveBase.straight(-5 * 25.4)
+    attachment.run_angle(500, 250)
+    driveBase.settings(straight_speed=100)
+    driveBase.straight(5 * 25.4)
+    attachment.run_angle(500, -150)
+    driveBase.settings(straight_speed=400)
+    driveBase.straight(-3 * 25.4)
+    driveBase.turn(45)
+    driveBase.straight(-28 * 25.4, then=Stop.COAST)

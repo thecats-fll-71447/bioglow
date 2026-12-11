@@ -27,7 +27,7 @@ def get_selection_list():
             selection_list.append(menu_item)
     return selection_list
 
-def get_code_to_run(selection, color):
+def execute_mission(selection, color):
     selections = [sublist for sublist in MISSIONS if sublist[0] == selection]
     mission_to_run = [sublist for sublist in MISSIONS if sublist[1] == color]
     return mission_to_run[0][2]()

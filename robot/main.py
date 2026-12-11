@@ -29,8 +29,8 @@
 from pybricks.parameters import Color
 from pybricks.tools import hub_menu
 
-from robot import hub, driveBase, resetDriveSettings, resetAttachmentSettings
-
+from robot import hub, driveBase, colorSensor, resetDriveSettings, resetAttachmentSettings
+import missions
 import run_a_keystone
 import run_b_fungus
 import run_c_city
@@ -41,21 +41,20 @@ import run_d_forest_elder
 sequence_index=0
 
 # Base options in strict sequential order (excluding 'Q')
-base_options = ["A", "B", "C", "D", "1", "2"]
-
+base_options = missions.get_selection_list()
 selected = 0
-last_selected = "1"  # Default startup focus
+last_selected = base_options[0]  # Default startup focus
 
-# Which code each menu selection runs
-mission_map = {
-    "A": run_a_keystone.run,
-    "B": run_b_fungus.run,
-    "C": run_c_city.run,
-    "D": run_d_forest_elder.run,
-    "1": run_1_drone.run,
-    "2": run_2_color.run,
-    "Q": lambda: None,   # quit
-}
+# # Which code each menu selection runs
+# mission_map = {
+#     "A": run_a_keystone.run,
+#     "B": run_b_fungus.run,
+#     "C": run_c_city.run,
+#     "D": run_d_forest_elder.run,
+#     "1": run_1_drone.run,
+#     "2": run_2_color.run,
+#     "Q": lambda: None,   # quit
+# }
 
 
 while selected != "Q":
@@ -82,10 +81,9 @@ while selected != "Q":
     # Pass the ordered list into the hub menu
     selected = hub_menu(*dynamic_options)
 
-    if selected in mission_map:
-        # Save selection context if it is a real mission (ignores 'Q')
-        if selected != "Q":
-            last_selected = selected
+    if selected in base_options:
+
+        last_selected = selected
 
         hub.light.on(Color.YELLOW)
         driveBase.use_gyro(True)
@@ -93,7 +91,7 @@ while selected != "Q":
         resetAttachmentSettings()
 
         # Execute the mission code block
-        mission_map[selected]()
+        missions.execute_mission(selected, colorSensor.color())
 
     else:
         print("Invalid selection")
