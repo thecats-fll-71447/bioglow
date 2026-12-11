@@ -1,5 +1,6 @@
 
-from pybricks.tools import wait, Stop
+from pybricks.parameters import Stop
+from pybricks.tools import wait
 from robot import driveBase, attachment
 
 def run():
