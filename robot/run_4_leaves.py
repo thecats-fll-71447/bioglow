@@ -12,16 +12,15 @@ from robot import driveBase, attachment, colorSensor, INCHES_TO_MM, default_turn
 
 def check():
     driveBase.settings(straight_speed=300)
-
     # Check the Leaves
     # the second black line has to be alined to the right side of the robot
     driveBase.straight(28 * 25.4)
     driveBase.turn(-45)
     driveBase.straight(5 * 25.4)
-    attachment.run_angle(500, -60)
     driveBase.straight(-15)
+    attachment.run_angle(500, -80)
     wait(1500)
-    attachment.run_angle(500, 60, Stop.COAST)
+    attachment.run_angle(500, 80, Stop.COAST)
     driveBase.straight(-3 * 25.4)
     driveBase.turn(45)
     driveBase.straight(-28 * 25.4)
@@ -48,4 +47,4 @@ def grab():
     driveBase.settings(straight_speed=400)
     driveBase.straight(-3 * 25.4)
     driveBase.turn(45)
-    driveBase.straight(-28 * 25.4, then=Stop.COAST)
+    driveBase.straight(-30 * 25.4, then=Stop.COAST)
