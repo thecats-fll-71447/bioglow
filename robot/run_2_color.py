@@ -28,8 +28,10 @@ def run():
         run_seeds.run()
     if colorSensor.color() == Color.RED:
         run_3_rock.run()
-    if colorSensor.color() == Color.BLUE or colorSensor.color() == Color.YELLOW:
-        run_4_leaves.run()
+    if colorSensor.color() == Color.BLUE:
+        run_4_leaves.check()
+    if colorSensor.color() == Color.YELLOW:
+        run_4_leaves.grab()
     if colorSensor.color() == Color.GREEN:
         run_9_vine_roots.run()
 
