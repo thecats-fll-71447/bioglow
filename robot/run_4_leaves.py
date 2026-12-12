@@ -22,7 +22,7 @@ def check():
     wait(1500)
     attachment.run_angle(500, 80, Stop.COAST)
     driveBase.straight(-3 * 25.4)
-    driveBase.turn(45)
+    driveBase.turn(48)
     driveBase.straight(-28 * 25.4)
 
     # Grab the Leaves
@@ -46,5 +46,5 @@ def grab():
     attachment.run_angle(500, -150)
     driveBase.settings(straight_speed=400)
     driveBase.straight(-3 * 25.4)
-    driveBase.turn(45)
+    driveBase.turn(48)
     driveBase.straight(-30 * 25.4, then=Stop.COAST)

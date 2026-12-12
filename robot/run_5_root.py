@@ -14,5 +14,5 @@ def run():
     driveBase.straight(1000)
     attachment.dc(-100)
     wait(1000)
-    attachment.dc(0)
+    attachment.stop()
     driveBase.straight(-1000)
