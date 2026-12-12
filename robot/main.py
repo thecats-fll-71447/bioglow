@@ -89,7 +89,7 @@ while selected != "Q":
         driveBase.use_gyro(True)
         resetDriveSettings()
         resetAttachmentSettings()
-
+        driveBase.reset
         # Execute the mission code block
         missions.execute_mission(selected, colorSensor.color())
 

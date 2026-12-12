@@ -12,7 +12,7 @@ from pybricks.tools import wait
 def run():
     driveBase.settings(straight_speed=400)
     driveBase.straight(1000)
-    attachment.dc(100)
+    attachment.dc(-100)
     wait(1000)
     attachment.dc(0)
     driveBase.straight(-1000)

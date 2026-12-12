@@ -30,7 +30,7 @@ def check():
 def grab():
     # The main program starts here.
     # the second black line has to be alined to the right side of the robot
-    driveBase.settings(straight_speed=400)
+    driveBase.settings(straight_speed=300)
     attachment.run_angle(500, -250)
     driveBase.straight(30 * 25.4)
     driveBase.turn(-45)

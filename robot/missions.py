@@ -17,7 +17,8 @@ MISSIONS = [
     ["2",     Color.BLUE,   run_4_leaves.check,      "M04 check",    "Brandon"],
     ["2",     Color.YELLOW, run_4_leaves.grab,       "M04 grab",     "Brandon"],
     ["2",     Color.GREEN,  run_9_vine_roots.run,    "M08 M05",      "Brandon/Konrad"],
-    ["2",     Color.WHITE,  run_seeds.run,           "M02",          "Brandon"]
+    ["2",     Color.WHITE,  run_seeds.run,           "M02",          "Brandon"],
+    ["3",     Color.WHITE,  run_5_root.run,          "M03",          "Brandon"]
 ]
 
 def get_selection_list():
