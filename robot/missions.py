@@ -10,14 +10,15 @@ MISSIONS = [
     # menu    color         code to run
     ["A",     None,         run_a_keystone.run],
     ["B",     None,         run_b_fungus.run],
-    ["C",     None,         run_c_city.run],
-    ["D",     None,         run_c_v2.run],
+    ["C",     None,         run_c_v2.run],
+    #["D",     None,         run_c_v2.run],
     ["1",     None,         run_1_drone.run],
     ["2",     Color.RED,    run_3_rock.run],
     ["2",     Color.BLUE,   run_4_leaves.check],
     ["2",     Color.YELLOW, run_4_leaves.grab],
     ["2",     Color.GREEN,  run_9_vine_roots.run],
-    ["2",     Color.WHITE,  run_seeds.run]
+    ["2",     Color.WHITE,  run_seeds.run],
+    ["3",     Color.WHITE,  run_5_root.run]
 ]
 
 def get_selection_list():
