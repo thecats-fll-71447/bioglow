@@ -3,15 +3,14 @@
 from pybricks.parameters import Color
 from robot import MissionNotDefined
 
-import run_a_keystone, run_b_fungus, run_c_city, run_1_drone
-import run_3_rock, run_4_leaves, run_9_vine_roots, run_seeds, run_d_forest_elder, run_c_v2, run_5_root
+import run_a_keystone, run_b_fungus, run_1_drone
+import run_3_rock, run_4_leaves, run_9_vine_roots, run_seeds, run_c_v2, run_5_root
 
 MISSIONS = [
     # menu    color         code to run
     ["A",     None,         run_a_keystone.run],
     ["B",     None,         run_b_fungus.run],
     ["C",     None,         run_c_v2.run],
-    #["D",     None,         run_c_v2.run],
     ["1",     None,         run_1_drone.run],
     ["2",     Color.RED,    run_3_rock.run],
     ["2",     Color.BLUE,   run_4_leaves.check],
